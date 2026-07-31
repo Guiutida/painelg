@@ -58,7 +58,7 @@ export function AppSidebar() {
           {!collapsed && (
             <span className="min-w-0">
               <span className="block truncate text-display text-[15px] font-semibold leading-tight">
-                Lumière
+                Studio Júlia Gatti
               </span>
               <span className="block truncate text-[11px] text-muted-foreground">Lash Studio</span>
             </span>
